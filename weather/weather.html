@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>InfoBase - Weather</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Varela+Round&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="weather.css"
+    >
+
+    <script
+        src="weather.js"
+        defer
+    ></script>
+
+</head>
+
+
+<body>
+
+    <!-- ========================================================= -->
+    <!-- HEADER -->
+
+    <header>
+
+        <!-- Home logo -->
+
+        <div class="header-left">
+
+            <a href="../index.html" class="home-logo" title="Back to Home">
+                <img src="image_homeLogo.png" alt="InfoBase Logo">
+            </a>
+
+        </div>
+
+
+        <!-- Page title -->
+
+        <div class="header-center">
+
+            <h1>Weather</h1>
+
+            <p>Live weather information around the world</p>
+
+        </div>
+
+
+        <!-- Empty right side -->
+
+        <div class="header-right"></div>
+
+    </header>
+
+
+    <!-- ========================================================= -->
+    <!-- MAIN -->
+
+    <main>
+
+
+        <!-- Search -->
+
+        <section class="search-section">
+
+            <h2>Search for a city</h2>
+
+            <div class="search-container">
+
+                <input
+                    type="text"
+                    id="city-input"
+                    placeholder="Enter a city..."
+                    autocomplete="off"
+                >
+
+                <button id="search-button">
+                    Search
+                </button>
+
+                <div id="suggestions"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Weather information -->
+
+        <section
+            id="weather-section"
+            class="weather-section hidden"
+        >
+
+            <div class="location-title">
+
+                <h2 id="city-name">
+                    --
+                </h2>
+
+                <p id="country-name">
+                    --
+                </p>
+
+            </div>
+
+
+            <!-- Current weather -->
+
+            <div class="current-weather">
+
+                <div class="current-main">
+
+                    <div
+                        id="weather-icon"
+                        class="weather-icon"
+                    >
+                        🌤️
+                    </div>
+
+                    <div>
+
+                        <div
+                            id="current-temperature"
+                            class="current-temperature"
+                        >
+                            --°C
+                        </div>
+
+                        <div
+                            id="weather-description"
+                            class="weather-description"
+                        >
+                            --
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="current-details">
+
+                    <div class="weather-detail">
+                        <span>🌡️ Feels like</span>
+                        <strong id="feels-like">--</strong>
+                    </div>
+
+                    <div class="weather-detail">
+                        <span>💧 Humidity</span>
+                        <strong id="humidity">--</strong>
+                    </div>
+
+                    <div class="weather-detail">
+                        <span>💨 Wind</span>
+                        <strong id="wind">--</strong>
+                    </div>
+
+                    <div class="weather-detail">
+                        <span>🧭 Wind direction</span>
+                        <strong id="wind-direction">--</strong>
+                    </div>
+
+                    <div class="weather-detail">
+                        <span>☁️ Cloud cover</span>
+                        <strong id="cloud-cover">--</strong>
+                    </div>
+
+                    <div class="weather-detail">
+                        <span>🌧️ Precipitation</span>
+                        <strong id="precipitation">--</strong>
+                    </div>
+
+                    <div class="weather-detail">
+                        <span>👁️ Visibility</span>
+                        <strong id="visibility">--</strong>
+                    </div>
+
+                    <div class="weather-detail">
+                        <span>🎚️ Pressure</span>
+                        <strong id="pressure">--</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Sun -->
+
+            <div class="sun-card">
+
+                <div>
+                    <span>🌅 Sunrise</span>
+                    <strong id="sunrise">--</strong>
+                </div>
+
+                <div>
+                    <span>🌇 Sunset</span>
+                    <strong id="sunset">--</strong>
+                </div>
+
+                <div>
+                    <span>☀️ UV Index</span>
+                    <strong id="uv-index">--</strong>
+                </div>
+
+            </div>
+
+
+            <!-- Forecast -->
+
+            <h2 class="forecast-title">
+                7-Day Forecast
+            </h2>
+
+            <div
+                id="forecast"
+                class="forecast"
+            ></div>
+
+        </section>
+
+
+        <!-- Error -->
+
+        <div
+            id="error-message"
+            class="error-message hidden"
+        ></div>
+
+    </main>
+
+
+    <!-- ========================================================= -->
+    <!-- FOOTER -->
+
+    <footer>
+
+        <span>
+            Weather data provided by Open-Meteo ⛅
+        </span>
+
+        <p id="copy">
+            Copyright saved to Info Base by Shachar Budilovsky © 
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
